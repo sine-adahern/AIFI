@@ -1,4 +1,6 @@
-# Cookie Analysis Browser Extension
+#Cookie Cutter 
+
+Cookie Analysis Browser Extension
 
 A privacy-focused browser extension pipeline that analyses, decodes, and explains cookies entirely offline with no cookie values ever sent to external services.
 
